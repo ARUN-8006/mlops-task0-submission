@@ -1,2 +1,1 @@
-# mlops-task0-submission
-Minimal MLOps Batch Signal Pipeline with YAML Configuration, Deterministic Processing, Structured Logging, Metrics Reporting, and Docker Support.
+A production-style MLOps batch processing pipeline that loads OHLCV market data, computes rolling-average trading signals, generates machine-readable metrics, provides structured logging, and runs consistently both locally and in Docker.
